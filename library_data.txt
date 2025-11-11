@@ -1,0 +1,9 @@
+#BOOKS
+1000|Effective Java|Joshua Bloch|2018|true|programming;java
+1001|Clean Code|Robert C. Martin|2008|false|programming
+1002|Design Patterns|Gang of Four|1994|true|design;patterns
+1003|Algorithms|Sedgewick|2011|true|algorithms
+#USERS
+1004|Alice
+#LOANS
+1005|1004|1001|2025-11-18|false
